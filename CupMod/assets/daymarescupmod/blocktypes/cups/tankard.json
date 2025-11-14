@@ -18,7 +18,7 @@
 	attributes: {
 		handbook: {
 			ignoreCreativeInvStacks: true,
-			groupBy: ["tankard-*-{color}"]
+			groupBy: ["tankard-*"]
 		},
 		shelvable: true,
 		liquidContainerProps: {

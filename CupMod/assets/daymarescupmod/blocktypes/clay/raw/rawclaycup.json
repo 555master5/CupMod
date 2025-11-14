@@ -20,7 +20,7 @@
 			scale: 0.9
 		},
 		handbook:{
-			groupBy: ["rawcup-*-{color}"]
+			groupBy: ["rawclaycup-*"]
 		}
 	},
 	attributesByType:{

@@ -16,7 +16,7 @@
 	attributes: {
 		handbook: {
 			ignoreCreativeInvStacks: true,
-			groupBy: ["claycup-*-{color}"]
+			groupBy: ["claycup-*"]
 		},
 		shelvable: true,
 		liquidContainerProps: {

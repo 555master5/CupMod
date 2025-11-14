@@ -17,7 +17,7 @@
 	attributes: {
 		handbook: {
 			ignoreCreativeInvStacks: true,
-			groupBy: ["wineglass-*-{color}"]
+			groupBy: ["wineglass-*"]
 		},
 		shelvable: true,
 		liquidContainerProps: {
