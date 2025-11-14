@@ -20,7 +20,7 @@
 			scale: 0.9
 		},
 		handbook:{
-			groupBy: ["rawshot-*-{color}"]
+			groupBy: ["rawclayshot-*"]
 		}
 	},
 	attributesByType:{
